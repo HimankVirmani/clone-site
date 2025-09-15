@@ -1,0 +1,25 @@
+import React from 'react'
+import Header from './components/Header'
+import Hero from './components/Hero'
+import Features from './components/Features'
+import OtherFeatures from './components/OtherFeatures'
+import Hardware from './components/Hardware'
+import About from './components/About'
+import Footer from './components/Footer'
+import './App.css'
+
+function App() {
+  return (
+    <div className="App">
+      <Header />
+      <Hero />
+      <Features />
+      <OtherFeatures />
+      <Hardware />
+      <About />
+      <Footer />
+    </div>
+  )
+}
+
+export default App

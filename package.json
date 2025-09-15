@@ -1,0 +1,20 @@
+{
+  "name": "pop-os-clone",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A clone of the Pop OS website frontend",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

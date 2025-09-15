@@ -1,0 +1,195 @@
+.hardware {
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  padding: 100px 0;
+}
+
+.hardware-intro {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.hardware-subtitle {
+  font-size: 2rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 20px;
+}
+
+.hardware-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-bottom: 100px;
+}
+
+.hardware-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.hardware-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 140, 0, 0.1), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hardware-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 140, 0, 0.4);
+  box-shadow: 0 20px 40px rgba(255, 140, 0, 0.15);
+}
+
+.hardware-card:hover::before {
+  opacity: 1;
+}
+
+.hardware-icon {
+  font-size: 4rem;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.hardware-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hardware-content h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ff8c00, #ffaa44);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hardware-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 25px;
+}
+
+.hardware-link {
+  color: #ff8c00;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.hardware-link:hover {
+  color: #ffaa44;
+  border-bottom-color: #ff8c00;
+}
+
+.hardware-showcase {
+  background: linear-gradient(135deg, rgba(255, 140, 0, 0.1), rgba(255, 170, 68, 0.05));
+  border: 1px solid rgba(255, 140, 0, 0.2);
+  border-radius: 20px;
+  padding: 60px;
+  text-align: center;
+}
+
+.showcase-content h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #ff8c00, #ffaa44);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.showcase-content p {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.showcase-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.showcase-actions .btn {
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 180px;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .hardware {
+    padding: 60px 0;
+  }
+  
+  .hardware-intro {
+    margin-bottom: 50px;
+  }
+  
+  .hardware-subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .hardware-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+  
+  .hardware-card {
+    padding: 30px 20px;
+  }
+  
+  .hardware-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .hardware-content h4 {
+    font-size: 1.3rem;
+  }
+  
+  .hardware-showcase {
+    padding: 40px 25px;
+  }
+  
+  .showcase-content h3 {
+    font-size: 2rem;
+  }
+  
+  .showcase-content p {
+    font-size: 1.1rem;
+  }
+  
+  .showcase-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .showcase-actions .btn {
+    min-width: 250px;
+  }
+}
